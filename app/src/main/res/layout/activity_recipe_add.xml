@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- Header -->
+    <View
+        android:id="@+id/vCreateNewRecipeHeader"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/honey_bronze"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Create New Recipe Title -->
+    <TextView
+        android:id="@+id/tvCreateNewRecipe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_create_new_recipe"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="28sp"
+        android:letterSpacing="-0.04"
+        android:textColor="@color/verdigris"
+        app:layout_constraintTop_toTopOf="@id/vCreateNewRecipeHeader"
+        app:layout_constraintBottom_toBottomOf="@id/vCreateNewRecipeHeader"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Recipe Page -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/ivory_mist"
+        app:layout_constraintTop_toBottomOf="@id/vCreateNewRecipeHeader"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Recipe Page Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="5dp">
+
+            <!-- Recipe Title -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/white"
+                app:strokeColor="@color/black"
+                app:strokeWidth="1dp">
+
+                <EditText
+                    android:id="@+id/etRecipeTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:hint="@string/label_recipe_title"
+                    android:textColorHint="@color/gray"
+                    android:padding="10dp"
+                    android:textSize="27sp"
+                    android:letterSpacing="-0.02"
+                    android:background="@null"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Recipe Servings Container -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/white"
+                app:strokeColor="@color/black"
+                app:strokeWidth="1dp"
+                app:contentPadding="0dp"
+                app:contentPaddingBottom="0dp">
+
+                <!-- Recipe Servings -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingStart="10dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:gravity="center_vertical"
+                    tools:ignore="RtlSymmetry"
+                    android:background="@color/white">
+
+                    <!-- Recipe Servings Label -->
+                    <TextView
+                        android:text="@string/label_recipe_servings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="7dp"
+                        android:fontFamily="sans-serif"
+                        android:textAllCaps="true"
+                        android:textSize="16sp"
+                        android:letterSpacing="0.05"
+                        android:textColor="@color/tangerine_dream" />
+
+                    <!-- Recipe Servings Value -->
+                    <EditText
+                        android:id="@+id/etRecipeServings"
+                        android:text="@string/placeholder_recipe_servings"
+                        android:inputType="number"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="7dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/black"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Recipe Ingredients Container -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/white"
+                app:strokeColor="@color/black"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:id="@+id/llIngredientsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_margin="10dp"
+                    android:background="@color/white"
+                    android:padding="1dp">
+
+                    <!-- Recipe Ingredients Title -->
+                    <TextView
+                        android:text="@string/label_recipe_ingredients"
+                        android:textSize="16sp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.1"
+                        android:textColor="@color/tangerine_dream"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Add Ingredient Button -->
+                    <com.google.android.material.floatingactionbutton.FloatingActionButton
+                        android:id="@+id/fabAddIngredient"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="8dp"
+                        android:clickable="true"
+                        android:backgroundTint="@color/verdigris"
+                        app:tint="@color/frosted_mint"
+                        app:srcCompat="@android:drawable/ic_input_add"
+                        app:elevation="0dp"
+                        app:fabSize="mini"
+                        app:borderWidth="0dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Recipe Description Container -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/white"
+                app:strokeColor="@color/black"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_margin="10dp"
+                    android:background="@color/white"
+                    android:padding="1dp">
+
+                    <!-- Recipe Description Title -->
+                    <TextView
+                        android:text="@string/label_recipe_description"
+                        android:textSize="16sp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.1"
+                        android:textColor="@color/tangerine_dream"
+                        android:layout_marginBottom="8dp" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:hint="@string/placeholder_recipe_description">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etRecipeDescription"
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:inputType="textMultiLine"
+                            android:gravity="top|start"
+                            android:minLines="4"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Add Recipe Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddRecipe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/action_add_recipe"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:clickable="true"
+        app:backgroundTint="@color/verdigris"
+        app:cornerRadius="8dp"
+        app:strokeColor="@color/frosted_mint"
+        app:strokeWidth="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

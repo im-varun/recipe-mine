@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ivory_mist"
+    android:fitsSystemWindows="true">
+
+    <!-- Page Header -->
+    <View
+        android:id="@+id/vPageHeader"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/honey_bronze"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Create New Tag Header -->
+    <TextView
+        android:id="@+id/tvCreateNewTagHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/title_create_tag_activity"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="28sp"
+        android:letterSpacing="-0.04"
+        android:textColor="@color/verdigris"
+        app:layout_constraintTop_toTopOf="@id/vPageHeader"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Tag List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTagList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="12dp"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toBottomOf="@id/vPageHeader"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- New Tag Input Bar -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilNewTagInputBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        app:errorEnabled="true"
+        app:hintEnabled="false"
+        app:boxBackgroundColor="@color/white"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxStrokeColor="@color/black"
+        app:boxStrokeWidth="2dp"
+        app:boxStrokeWidthFocused="2dp"
+        app:layout_constraintTop_toBottomOf="@id/tvCreateNewTagHeader"
+        app:layout_constraintBottom_toBottomOf="@id/vPageHeader"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnSaveTag">
+
+        <!-- New Tag Name -->
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etTagName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_tag_name"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif"
+            android:textColorHint="@color/gray"
+            android:background="@null"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:inputType="text"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Save Tag Button -->
+    <Button
+        android:id="@+id/btnSaveTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="@color/verdigris"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.05"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="@string/action_save_tag"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvCreateNewTagHeader"
+        app:layout_constraintBottom_toBottomOf="@id/vPageHeader"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

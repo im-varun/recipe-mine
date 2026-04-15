@@ -1,0 +1,94 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">Recipe Mine</string>
+
+    <!-- Activity Titles -->
+    <string name="title_homepage_activity">Recipe Mine</string>
+    <string name="title_recipepage_activity">Recipe Page</string>
+    <string name="title_searchpage_activity">Search Page</string>
+    <string name="title_favoritespage_activity">Favorites Page</string>
+    <string name="title_createpage_activity">Create Page</string>
+    <string name="title_editpage_activity">Edit Page</string>
+    <string name="title_create_tag_activity">Create New Tag</string>
+    <string name="title_scalerpage_activity">Ingredients Scaling Calculator</string>
+    <string name="title_create_new_recipe">Create New Recipe</string>
+    <string name="title_edit_recipe">Edit Recipe</string>
+    <string name="title_search_recipe">Search Recipe</string>
+    <string name="title_manage_recipe_tags">Manage Recipe Tags</string>
+
+    <!-- Actions -->
+    <string name="action_search">Search</string>
+    <string name="action_submit">Submit</string>
+    <string name="action_save_tag">Save</string>
+    <string name="action_view_favorite_recipes">View Favorite Recipes</string>
+    <string name="action_favorite_recipe">Favorite</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_add_recipe">Add Recipe</string>
+    <string name="action_global_tag_creation">Global Tag Creation</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_update">Update</string>
+    <string name="action_calculate">Calculate</string>
+
+    <!-- Input Hints -->
+    <string name="hint_search_keyword">Enter keyword</string>
+    <string name="hint_tag_name">Enter tag name</string>
+
+    <!-- Recipe -->
+    <string name="label_recipe_title">Recipe Title</string>
+    <string name="label_recipes_empty_state">No recipes found.</string>
+    <string name="label_recipe_selector_empty_state">No recipes available. Please add a recipe first.</string>
+
+    <!-- Recipe Ingredients -->
+    <string name="label_recipe_ingredients">Ingredients</string>
+    <string name="placeholder_recipe_ingredient_quantity">Quantity</string>
+    <string name="placeholder_recipe_ingredient_unit">Unit</string>
+    <string name="placeholder_recipe_ingredient_name">Name</string>
+
+    <!-- Recipe Servings -->
+    <string name="label_recipe_servings">Servings:</string>
+    <string name="placeholder_recipe_servings">1</string>
+
+    <!-- Recipe Description -->
+    <string name="label_recipe_description">Description</string>
+    <string name="placeholder_recipe_description">Write description here</string>
+
+    <!-- Recipe Favorites -->
+    <string name="label_recipe_favorites">My Favorite Recipes</string>
+
+    <!-- Tag -->
+    <string name="manage_recipe_tag_header">Manage Tags for the Recipe</string>
+    <string name="label_tag_name">Tag Name</string>
+    <string name="label_tags_empty_state">No tags available.</string>
+
+    <!-- Recipe Deletion -->
+    <string name="delete_dialog_confirmation">Are you sure you want to \ndelete this recipe?</string>
+
+    <!-- Icons for Recipe Page -->
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="shopping_tag">Shopping Tag</string>
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+
+    <!-- Calculator -->
+    <string name="placeholder_servings">Servings</string>
+
+    <!-- Recipe Tags -->
+    <string name="label_assigned_tags_summary">Assigned Tags</string>
+    <string name="label_no_tags_assigned">No tags assigned.</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_recipe_added">Recipe added successfully</string>
+    <string name="toast_recipe_updated">Recipe updated successfully</string>
+    <string name="toast_recipe_deleted">Recipe deleted successfully</string>
+    <string name="toast_tag_added">Tag added successfully</string>
+    <string name="toast_recipe_tags_updated">Recipe tags updated successfully</string>
+    <string name="toast_invalid_number_of_servings">Invalid number of servings</string>
+    <string name="toast_at_least_one_ingredient">A recipe must have at least one ingredient</string>
+    <string name="toast_select_recipe">Please select a recipe</string>
+    <string name="toast_recipe_copied">Recipe copied to clipboard</string>
+
+    <string name="clip_label_recipe_copied">Recipe Mine Recipe</string>
+    <string name="chooser_label_share_recipe">Share Recipe Via</string>
+</resources>

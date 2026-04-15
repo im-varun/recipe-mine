@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- Recipe Page -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/ivory_mist"
+        android:paddingTop="30dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Recipe Page Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Recipe Action Buttons Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <!-- Recipe Delete button icon -->
+                <ImageButton
+                    android:id="@+id/btnRecipeDelete"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/delete"
+                    android:layout_margin="8dp"
+                    app:tint="@color/verdigris"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <!-- Recipe Edit button icon  -->
+                <ImageButton
+                    android:id="@+id/btnRecipeEdit"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_edit"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/edit"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginTop="8dp"
+                    app:tint="@color/verdigris"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/btnRecipeDelete"/>
+
+                <!-- Recipe Tag button icon -->
+                <ImageButton
+                    android:id="@+id/btnRecipeTag"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_shopping_tag"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/shopping_tag"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginTop="8dp"
+                    app:tint="@color/verdigris"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/btnRecipeEdit"/>
+
+                <!-- Recipe Share button icon -->
+                <ImageButton
+                    android:id="@+id/btnRecipeShare"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_share"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/share"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginTop="8dp"
+                    app:tint="@color/verdigris"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/btnRecipeTag"/>
+
+                <!-- Recipe Copy button icon -->
+                <ImageButton
+                    android:id="@+id/btnRecipeCopy"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_copy"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/copy"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginTop="8dp"
+                    app:tint="@color/verdigris"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/btnRecipeTag"/>
+            </LinearLayout>
+
+            <!-- Recipe Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Recipe Title -->
+                <TextView
+                    android:id="@+id/tvRecipeTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/label_recipe_title"
+                    android:textColor="@color/verdigris"
+                    android:layout_margin="10dp"
+                    android:textSize="32sp"
+                    android:letterSpacing="-0.02" />
+
+                <!-- Recipe Servings -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginHorizontal="10dp"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="center_vertical"
+                    android:background="@color/ivory_mist">
+
+                    <!-- Recipe Servings Label -->
+                    <TextView
+                        android:text="@string/label_recipe_servings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="7dp"
+                        android:fontFamily="sans-serif"
+                        android:textAllCaps="true"
+                        android:textSize="12sp"
+                        android:letterSpacing="0.05"
+                        android:textColor="@color/tangerine_dream" />
+
+                    <!-- Recipe Servings Value -->
+                    <TextView
+                        android:id="@+id/tvRecipeServings"
+                        android:text="@string/placeholder_recipe_servings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="7dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/black"/>
+                </LinearLayout>
+
+                <!-- Recipe Ingredients Container -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:strokeColor="@color/black"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="10dp"
+                        android:padding="12dp">
+
+                        <!-- Recipe Ingredients Title -->
+                        <TextView
+                            android:text="@string/label_recipe_ingredients"
+                            android:textSize="16sp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-medium"
+                            android:textAllCaps="true"
+                            android:letterSpacing="0.1"
+                            android:textColor="@color/tangerine_dream"
+                            android:layout_marginBottom="8dp" />
+
+                        <!-- Recipe Ingredients List Container -->
+                        <LinearLayout
+                            android:id="@+id/llIngredientsContainer"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_margin="10dp"
+                            android:background="@color/white"
+                            android:padding="12dp">
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Recipe Description Container -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:strokeColor="@color/black"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="10dp"
+                        android:background="@color/white"
+                        android:padding="12dp">
+
+                        <!-- Recipe Description Title -->
+                        <TextView
+                            android:text="@string/label_recipe_description"
+                            android:textSize="16sp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-medium"
+                            android:textAllCaps="true"
+                            android:letterSpacing="0.1"
+                            android:textColor="@color/tangerine_dream"
+                            android:layout_marginBottom="8dp" />
+
+                        <!-- Recipe Description Content -->
+                        <TextView
+                            android:id="@+id/tvRecipeDescription"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/black"
+                            android:layout_marginStart="8dp"
+                            android:fontFamily="sans-serif"
+                            android:lineSpacingExtra="4sp"
+                            android:text="@string/placeholder_recipe_description" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
