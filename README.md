@@ -1,4 +1,4 @@
-# Recipe Mine 🍳
+# Recipe Mine (Personal Digital Cookbook)
 
 Recipe Mine is a personal digital cookbook that helps home cooks collect, protect, and organize their favorite meals in one secure place. By replacing scattered notes and broken web links, it creates a reliable, permanent home for preserving family traditions and personal culinary discoveries. The platform simplifies everyday cooking with intuitive features like custom organization tags, automatic ingredient scaling, and the ability to easily share beautifully formatted recipes with friends and family.
 
